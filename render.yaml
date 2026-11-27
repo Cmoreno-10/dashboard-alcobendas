@@ -1,0 +1,8 @@
+# Render Blueprint - Observatorio de calidad del aire de Alcobendas
+# Despliegue estático sin servidor, Python ni instalaciones.
+services:
+  - type: web
+    runtime: static
+    name: alcobendas-calidad-aire
+    buildCommand: mkdir -p dist && cp index.html dist/index.html
+    staticPublishPath: dist
